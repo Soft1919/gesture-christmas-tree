@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>手势圣诞树 · Gesture Christmas Tree</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+    <!-- 摄像头画面只用于本地识别，不显示在页面上 -->
+    <video id="video" playsinline muted hidden></video>
+
+    <div id="hud">
+      <header class="title">
+        <h1>Merry Christmas</h1>
+      </header>
+
+      <aside class="guide">
+        <div class="guide-row" data-g="FIST"><span class="ico">✊</span><span>握拳 · 聚成圣诞树</span></div>
+        <div class="guide-row" data-g="OPEN"><span class="ico">🖐️</span><span>张开手掌 · 散开</span></div>
+        <div class="guide-row" data-g="GRAB"><span class="ico">↔️</span><span>手放在画面左 / 右侧 · 旋转</span></div>
+        <div class="guide-row" data-g="ONE"><span class="ico">☝️</span><span>一根手指 · 换配色</span></div>
+        <div class="guide-row" data-g="TWO"><span class="ico">✌️</span><span>两根手指 · 下雪 / 停雪</span></div>
+        <div class="guide-row" data-g="THREE"><span class="ico">🤟</span><span>三根手指 · 烟花表演 开 / 关</span></div>
+        <p class="keys">键盘：空格 聚合/散开 · 1/2/3 · 鼠标拖动旋转 · H 隐藏面板</p>
+      </aside>
+
+      <div class="status">
+        <span id="cam-status" class="chip loading"><i></i><b>正在加载手势识别…</b></span>
+        <span id="theme-chip" class="chip theme"><b>经典红金</b></span>
+      </div>
+
+      <div id="gesture-indicator" class="gesture-indicator">
+        <span class="g-ico"></span>
+        <span class="g-name"></span>
+      </div>
+
+      <div id="toast" class="toast"></div>
+
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

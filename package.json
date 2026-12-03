@@ -1,0 +1,24 @@
+{
+  "name": "gesture-christmas-tree",
+  "version": "1.0.0",
+  "description": "用手势控制的交互式 3D 粒子圣诞树——带有粒子聚散、飘雪与烟花效果",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predev": "node scripts/copy-mediapipe.mjs",
+    "prebuild": "node scripts/copy-mediapipe.mjs"
+  },
+  "author": "Soft1919",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^1.2.3",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "vite": "^8.4.1"
+  },
+  "private": true
+}
